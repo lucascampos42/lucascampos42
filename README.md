@@ -6,18 +6,18 @@ Desenvolvedor Full Stack com foco em **Engenharia de Software, Inteligência Art
 
 | 💼 Atualmente | 🔍 Interesses |
 | :------------ | :------------ |
-| 🌍 **Geobyte** — Front-End & GIS<br>🚀 **CodesDevs** — Líder Técnico | Engenharia de Software • IA • DevOps • Cloud • Arquiteturas Escaláveis |
+| 🌍 **Geobyte** — Front-End & GIS<br>🚀 **CodesDevs** — Líder Técnico | Engenharia de Software • IA • DevOps • Cloud • Game Dev (Bevy) • Arquiteturas Escaláveis |
 
-📚 **Estudando atualmente:** Godot, Tauri, GIS e aprofundando em arquiteturas de software.
+📚 **Estudando atualmente:** Godot, Bevy (motor de jogos em Rust), Tauri, GIS e aprofundando em arquiteturas de software.
 
 ## 🌟 Projetos em Destaque
 
 | Projeto | Stack | Descrição |
 | :------ | :---: | :-------- |
-| **[NestJS Boilerplate](https://github.com/lucascampos42/nest-boilerplate)** | <img src="https://skillicons.dev/icons?i=nestjs,ts,docker" height="20"/> | Base robusta para backend com autenticação JWT e segurança. |
+| **[NestJS Boilerplate RBAC](https://github.com/lucascampos42/nest-boilerplate-rbac)** | <img src="https://skillicons.dev/icons?i=nestjs,ts,docker" height="20"/> | Base de backend com autenticação JWT e RBAC. |
 | **[Desafio Bemol](https://github.com/lucascampos42/desafio_bemol)** | <img src="https://skillicons.dev/icons?i=flutter,dart" height="20"/> | App Flutter consumindo Fake Store API com busca e favoritos. |
-| **[Checklar](https://github.com/lucascampos42/checklar)** | <img src="https://skillicons.dev/icons?i=flutter,nestjs" height="20"/> | App de lista de compras para o lar. |
-| **[Calculo XML](https://github.com/lucascampos42/calculo-xml)** | <img src="https://skillicons.dev/icons?i=angular,ts" height="20"/> | Somador de Impostos de NFe e Cupom Fiscal (NFC-e). |
+| **[Flustra](https://github.com/lucascampos42/Flustra)** | <img src="https://skillicons.dev/icons?i=rust,flutter" height="20"/> | Servidor modular em Rust + cliente Flutter, com HTTP/WS e SQLite/PostgreSQL. |
+| **[Client Desktop](https://github.com/lucascampos42/client-desktop)** | <img src="https://skillicons.dev/icons?i=tauri,angular,rust" height="20"/> | App desktop de backup com Tauri, Angular e Rust. |
 
 <table>
   <tr>
@@ -36,6 +36,8 @@ Desenvolvedor Full Stack com foco em **Engenharia de Software, Inteligência Art
 - Front-end (Angular, Vue, Flutter)
 - Back-end (NestJS, Node.js)
 - APIs REST
+- Rust
+- Game Dev (Godot)
 - DevOps
 - Docker
 - PostgreSQL
@@ -62,4 +64,4 @@ Desenvolvedor Full Stack com foco em **Engenharia de Software, Inteligência Art
 
 </div>
 
-<img src="https://skillicons.dev/icons?i=angular,vue,flutter,nestjs,ts,php,python,godot,docker,postgres,linux,wordpress,mongodb,prisma,vite,tauri,arch,bun,cloudflare,electron,github&perline=21" />
+<img src="https://skillicons.dev/icons?i=angular,vue,flutter,nestjs,ts,php,python,godot,bevy,rust,docker,postgres,linux,wordpress,mongodb,prisma,vite,tauri,arch,bun,cloudflare,electron,github&perline=23" />
