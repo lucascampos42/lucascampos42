@@ -37,7 +37,7 @@ Desenvolvedor Full Stack com foco em **Engenharia de Software, Inteligência Art
 - Back-end (NestJS, Node.js)
 - APIs REST
 - Rust
-- Game Dev (Godot)
+- Game Dev (Bevy)
 - DevOps
 - Docker
 - PostgreSQL
@@ -64,4 +64,4 @@ Desenvolvedor Full Stack com foco em **Engenharia de Software, Inteligência Art
 
 </div>
 
-<img src="https://skillicons.dev/icons?i=angular,vue,flutter,nestjs,ts,php,python,godot,bevy,rust,docker,postgres,linux,wordpress,mongodb,prisma,vite,tauri,arch,bun,cloudflare,electron,github&perline=23" />
+<img src="https://skillicons.dev/icons?i=angular,vue,flutter,nestjs,ts,php,python,bevy,rust,docker,postgres,linux,wordpress,mongodb,prisma,vite,tauri,arch,bun,cloudflare,electron,github&perline=22" />
